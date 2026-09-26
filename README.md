@@ -1,8 +1,8 @@
-# Olá, eu sou Danilo De Andrade Ferreira 👋
+# Olá, eu sou Danilo De Andrade Ferreira
 
-🎓 Estudante de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)  
-💻 Desenvolvedor em formação  
-📍 Rio Grande do Norte, Brasil
+Estudante de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)  
+Desenvolvedor em formação  
+Rio Grande do Norte, Brasil
 
 ## Sobre mim
 
@@ -10,8 +10,8 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
 Atualmente, estou aprimorando meus conhecimentos em desenvolvimento web e buscando oportunidades para aplicar meus conhecimentos em projetos reais.
 Tenho interesse principalmente em desenvolvimento de back-end, desenvolvimento web e construção de sistemas simples e eficientes.
 
-## Tecnologias
-Spring Boot
+## Frameworks
+- Spring Boot
 
 ### Linguagens
 - Go
@@ -23,14 +23,12 @@ Spring Boot
 - HTML
 - CSS
 - HTMX
-- Bootstrap
 
 ### Banco de Dados
 - PostgreSQL
 - MySQL
 
 ### Ferramentas
-- Git
 - GitHub
 - Docker
 - VS Code
@@ -45,10 +43,10 @@ Alguns dos projetos que venho desenvolvendo:
 
 ## Atualmente
 
-- 📚 Cursando TADS
-- 💻 Aprimorando conhecimentos em desenvolvimento web
-- 🚀 Desenvolvendo projetos para meu portfólio
-- 🔎 Buscando oportunidades para ingressar no mercado de tecnologia
+- Cursando TADS
+- Aprimorando conhecimentos em desenvolvimento web
+- Desenvolvendo projetos para meu portfólio
+- Buscando oportunidades para ingressar no mercado de tecnologia
 
 ## Objetivo
 
