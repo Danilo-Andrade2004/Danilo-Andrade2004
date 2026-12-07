@@ -6,9 +6,7 @@ Rio Grande do Norte, Brasil
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, arquitetura de sistemas e tecnologia.
-Atualmente, estou aprimorando meus conhecimentos em desenvolvimento web e buscando oportunidades para aplicar meus conhecimentos em projetos reais.
-Tenho interesse principalmente em desenvolvimento de back-end, desenvolvimento web e construção de sistemas simples e eficientes.
+Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, arquitetura de sistemas e tecnologia. Atualmente, estou aprimorando meus conhecimentos em desenvolvimento web e buscando oportunidades para aplicar meus conhecimentos em projetos reais. Tenho interesse principalmente em desenvolvimento de back-end, desenvolvimento web e construção de sistemas simples e eficientes.
 
 ## Frameworks
 - Spring Boot
@@ -31,7 +29,7 @@ Tenho interesse principalmente em desenvolvimento de back-end, desenvolvimento w
 ### Ferramentas
 - GitHub
 - Docker
-- VS Code
+- RabbitMQ
 
 ## Projetos
 
@@ -52,8 +50,3 @@ Alguns dos projetos que venho desenvolvendo:
 
 Construir experiência profissional através do desenvolvimento de sistemas e projetos reais, aprimorando continuamente minhas habilidades em programação e desenvolvimento de software.
 
----
-
-📫 **Contato**
-
-[LinkedIn](SEU_LINKEDIN) • [GitHub](SEU_GITHUB)
