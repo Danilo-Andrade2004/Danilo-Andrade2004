@@ -36,8 +36,6 @@ Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvol
 Alguns dos projetos que venho desenvolvendo:
 
 - **Trash Emperors** — Jogo educativo sobre reciclagem desenvolvido com Godot.
-- **Plataforma TADS** — Sistema web para gerenciamento de oportunidades acadêmicas, projetos e informações do curso.
-- **Projetos acadêmicos** — Sistemas desenvolvidos durante minha formação em TADS.
 
 ## Atualmente
 
